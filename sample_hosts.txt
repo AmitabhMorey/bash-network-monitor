@@ -1,0 +1,4 @@
+127.0.0.1:22
+example.com:80
+google.com:443
+localhost:9999
